@@ -1,0 +1,7 @@
+# Generated email output — contains employee PII (names, extensions, voicemail PINs,
+# temporary passwords). Never commit these.
+outlook/alerts/notices/
+outlook/maintenance/notices/
+outlook/newhire/users/
+outlook/terms/users/
+*.eml
